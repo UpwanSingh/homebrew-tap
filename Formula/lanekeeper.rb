@@ -1,28 +1,28 @@
 class Lanekeeper < Formula
   desc "Keeps every AI coding agent in its lane: detects clashes between parallel agents"
   homepage "https://lanekeeper.dev"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.0/lk-darwin-arm64"
-      sha256 "6aebefc692265792c7a3f9cc2ce32ae317ab391b347d92b7db457a8e9430410b"
+      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.1/lk-darwin-arm64"
+      sha256 "8e61ef73d653eb0902e8d00e7be0ac8f777d5ed067be6966b3d6777e1ee98c92"
     end
     on_intel do
-      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.0/lk-darwin-x64"
-      sha256 "5fb58accef4e5389299f455538918fa6914b4457d33273b0ff5b074dbffcc5f4"
+      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.1/lk-darwin-x64"
+      sha256 "0d06174d4cc6bfe39dcbb8258ecfb08ae7445b697a526aed1f8001f691e45983"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.0/lk-linux-arm64"
-      sha256 "b15417067c2c31f8877690aebe8bc8b10a37c1dd3567b282587605b3d09bb8ae"
+      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.1/lk-linux-arm64"
+      sha256 "4aabc0dfb09d7c4eaf109464800d52b5697f6ad4e8cf1a948b91cadad9fddbce"
     end
     on_intel do
-      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.0/lk-linux-x64"
-      sha256 "c4d6de8bee13be368e7c5f6d839e6322e3e99799d5445cf2b5185c4265810dee"
+      url "https://github.com/UpwanSingh/lanekeeper/releases/download/v0.2.1/lk-linux-x64"
+      sha256 "f140a229195806d34b80d409b5627868491042b96d5b34c2fbbcd5c7fd77b192"
     end
   end
 
